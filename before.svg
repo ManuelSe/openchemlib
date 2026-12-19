@@ -1,0 +1,14 @@
+<svg id="example" xmlns="http://www.w3.org/2000/svg" version="1.1" width="320px" height="200px" viewBox="0 0 320 200">
+	<style> #example {pointer-events:none; }  #example .event  { pointer-events:all;}  </style>
+	<circle cx="179" cy="89" r="22" fill="rgb(17,204,153)" />
+	<text x="171" y="97" stroke="none" font-size="26" fill="rgb(17,204,153)">C</text>
+	<text x="151" y="86" stroke="none" font-size="17" fill="rgb(17,204,153)">13</text>
+	<text x="206" y="103" stroke="none" font-size="17" fill="rgb(17,204,153)">3</text>
+	<text x="187" y="97" stroke="none" font-size="26" fill="rgb(17,204,153)">H</text>
+	<text x="130" y="119" stroke="none" font-size="26" fill="rgb(255,13,13)">O</text>
+	<text x="111" y="119" stroke="none" font-size="26" fill="rgb(255,13,13)">H</text>
+	<line x1="168" y1="95" x2="153" y2="103" style="stroke:rgb(0,0,0); stroke-width:2.0"/>
+	<line id="example:Bond:0" class="event" x1="179" y1="89" x2="140" y2="111" stroke-width="8" stroke-opacity="0"/>
+	<circle id="example:Atom:0" class="event" cx="179" cy="89" r="8" fill-opacity="0"/>
+	<circle id="example:Atom:1" class="event" cx="140" cy="111" r="8" fill-opacity="0"/>
+</svg>
